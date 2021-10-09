@@ -1,6 +1,4 @@
 Reference:
-Video (For Desktop, Temp):
-https://www.youtube.com/watch?v=p5Z_GGRCI5s&t=1187s
+[Video Hand Tracking](https://www.youtube.com/watch?v=p5Z_GGRCI5s&t=1187s) (Temp)
 
-MediaPipe:
-https://google.github.io/mediapipe/solutions/hands.html
+[MediaPipe](https://google.github.io/mediapipe/solutions/hands.html)
